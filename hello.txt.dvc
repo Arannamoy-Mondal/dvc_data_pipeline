@@ -1,0 +1,5 @@
+outs:
+- md5: d959f913c9caba66384a292b1935de42
+  size: 27
+  hash: md5
+  path: hello.txt
