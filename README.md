@@ -44,8 +44,15 @@ dvc stage add -n evaluate -d src/evaluate.py -d model/model.pkl -d data/raw/data
 
 
 
-# For run this pipeline
+# For runing the pipeline
 
 ```bash
 dvc repro
+```
+
+#
+
+```bash
+dvc pull -r origin
+dvc push -r origin
 ```
